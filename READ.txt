@@ -1,0 +1,8 @@
+near the end of 2024.
+
+compile: g++ render.cpp -o render \
+    -lsfml-graphics -lsfml-window -lsfml-system \
+    -I/usr/include/eigen3 \
+    -std=c++17 -O2
+
+run: ./render
